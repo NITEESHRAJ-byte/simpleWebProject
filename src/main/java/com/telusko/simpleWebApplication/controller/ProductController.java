@@ -1,7 +1,7 @@
 package com.telusko.simpleWebApplication.controller;
 
 import com.telusko.simpleWebApplication.model.Products;
-import com.telusko.simpleWebApplication.service.productService;
+import com.telusko.simpleWebApplication.service.ProductService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
@@ -10,7 +10,7 @@ import java.util.List;
 @RestController
 public class ProductController {
     @Autowired
-    productService service;
+    ProductService service;
 
     @GetMapping("/products")
     public List<Products> getProducts(){

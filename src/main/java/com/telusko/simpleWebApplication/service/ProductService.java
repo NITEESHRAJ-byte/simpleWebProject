@@ -8,7 +8,7 @@ import java.util.Arrays;
 import java.util.List;
 
 @Service
-public class productService {
+public class ProductService {
 
     List<Products> products = new ArrayList<>(Arrays.asList(new Products(101,"Iphone",5000),
                             new Products(102,"Laptop",70000),
